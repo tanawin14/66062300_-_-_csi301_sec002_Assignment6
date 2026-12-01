@@ -1,0 +1,41 @@
+```html
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bank DApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Bank DApp</h1>
+
+        <p>Student ID: 66062300</p>
+        <p>Name: ธนวินท์ จันทรานิเวศน์</p>
+
+        <button id="connectButton">Connect MetaMask</button>
+
+        <p id="account">Wallet: Not connected</p>
+
+        <h2>Deposit</h2>
+        <input type="number" id="depositAmount" placeholder="Amount in ETH">
+        <button id="depositButton">Deposit</button>
+
+        <h2>Withdraw</h2>
+        <input type="number" id="withdrawAmount" placeholder="Amount in ETH">
+        <button id="withdrawButton">Withdraw</button>
+
+        <h2>Balance</h2>
+        <button id="balanceButton">Check Balance</button>
+        <p id="balance">0 ETH</p>
+
+        <p id="status"></p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.5/dist/ethers.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+```
